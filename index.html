@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A free, open-source study companion for India's Civil Services aspirants.">
+<title>UPSC OpenPrep — Study workspace</title>
+<link rel="stylesheet" href="src/styles.css">
+<script defer src="src/data.js"></script><script defer src="src/core.js"></script><script defer src="src/app.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a href="#dashboard" class="brand"><span class="brand-mark" aria-hidden="true">O<span>↗</span></span><div><strong>OpenPrep</strong><small>UPSC CSE</small></div></a>
+  <nav aria-label="Main navigation" id="nav"></nav>
+  <div class="side-bottom"><div class="side-info"><span class="status-dot"></span><span>Local study space</span></div><p>Your progress stays on this device.</p><a class="side-link" href="#settings">Data &amp; privacy ↗</a></div>
+</aside>
+<main class="main">
+<header class="topbar"><button aria-label="Toggle navigation" class="mobile-menu icon-btn" id="mobileMenu">☰</button><div class="breadcrumb">Study space <span>/</span> <strong id="sectionName">Overview</strong></div><div class="top-right"><span class="date" id="todayLabel"></span><button class="icon-btn" id="quickAdd" title="Add study task" aria-label="Add study task">＋</button><span class="avatar" aria-label="Aspirant profile">A</span></div></header>
+<div id="view" tabindex="-1"></div>
+<footer>OpenPrep v0.1 · Independent community project · Not affiliated with UPSC.</footer>
+</main>
+</div>
+<dialog id="modal"><form id="modalForm" method="dialog"></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
