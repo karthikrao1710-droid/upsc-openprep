@@ -1,5 +1,7 @@
 # UPSC OpenPrep
 
+**[Launch the free study workspace](https://karthikrao1710-droid.github.io/upsc-openprep/)** · [Browse ways to contribute](https://github.com/karthikrao1710-droid/upsc-openprep/issues)
+
 A free, local-first study workspace for aspirants preparing for India's Civil Services Examination (CSE). This independent project is not affiliated with UPSC and does not claim to predict examination questions.
 
 ## Version 0.1
